@@ -1,1 +1,1 @@
-Welcome to the hello-world wiki!
+Created this wiki file for hello-world repository 
